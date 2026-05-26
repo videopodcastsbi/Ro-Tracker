@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667593370336",
+    "project_id": "qeis-website",
+    "storage_bucket": "qeis-website.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667593370336:android:3d0f523d0e7214b954be85",
+        "android_client_info": {
+          "package_name": "com.qeis.qeis_auth_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8G1o-a9SMV4XbKuNx0Im9jsbdCCEumjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
